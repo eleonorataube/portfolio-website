@@ -60,7 +60,7 @@ var I18N_EN = {
   'job3.text': 'Coordinating oncology patients in outpatient surgery - keeping the treatment process and the flow of information between patients, doctors and hospital departments running smoothly.',
   'exp.also': 'Also',
   'also.1': '<strong>Digital content creation</strong> student company "Trīsreizējs" · US company "Lift" · company "Milzu!" · Physical activity clinic "4x4"',
-  'also.2': '<strong>Dance teacher</strong> Pre-professional dance school "Benefice"',
+  'also.2': '<strong>Dance teacher</strong> Professional dance school "Benefice"',
   'also.3': '<strong>Executive assistant</strong> Physical activity clinic "4x4"',
 
   'proj.title': 'Projects',
