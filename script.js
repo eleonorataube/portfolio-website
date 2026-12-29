@@ -142,9 +142,15 @@
     var nav = document.createElement('div');
     nav.className = 'strip-nav';
     nav.innerHTML =
-      '<button type="button" class="strip-btn" data-dir="-1" aria-label="Iepriekšējie attēli">' + arrow(-1) + '</button>' +
-      '<button type="button" class="strip-btn" data-dir="1" aria-label="Nākamie attēli">' + arrow(1) + '</button>';
+      '<button type="button" class="strip-btn" data-dir="-1">' + arrow(-1) + '</button>' +
+      '<button type="button" class="strip-btn" data-dir="1">' + arrow(1) + '</button>';
     text.appendChild(nav);
+    function label() {
+      nav.children[0].setAttribute('aria-label', window.t ? t('aria.stripPrev') : 'Iepriekšējie attēli');
+      nav.children[1].setAttribute('aria-label', window.t ? t('aria.stripNext') : 'Nākamie attēli');
+    }
+    label();
+    document.addEventListener('langchange', label);
 
     var progress = document.createElement('div');
     progress.className = 'strip-progress';

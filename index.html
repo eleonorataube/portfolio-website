@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=46" />
+<link rel="stylesheet" href="styles.css?v=47" />
 </head>
 <body>
 
@@ -19,88 +19,94 @@
   <section class="hero">
     <header class="site-nav">
       <a class="brandmark" href="#top">Eleonora Taube</a>
-      <nav class="links">
-        <a href="#par-mani">Par mani</a>
-        <a href="#pieredze">Pieredze</a>
-        <a href="#darbi">Projekti</a>
-        <a href="#kontakti">Kontakti</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="links">
+          <a href="#par-mani" data-i18n="nav.about">Par mani</a>
+          <a href="#pieredze" data-i18n="nav.experience">Pieredze</a>
+          <a href="#darbi" data-i18n="nav.projects">Projekti</a>
+          <a href="#kontakti" data-i18n="nav.contact">Kontakti</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Valoda / Language">
+          <button type="button" data-lang="lv" aria-pressed="true">LV</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
     </header>
     <div class="hero-photo">
-      <img src="assets/images/hero-doorway.jpg" alt="Melnbalts kadrs - Eleonora ādas jakā stāv durvju ailē betona telpā" />
+      <img data-i18n-alt="alt.hero-doorway" src="assets/images/hero-doorway.jpg" alt="Melnbalts kadrs - Eleonora ādas jakā stāv durvju ailē betona telpā" />
     </div>
     <div class="hero-inner wrap">
-      <p class="hero-hello" aria-hidden="true">Hey, esmu...</p>
+      <p data-i18n="hero.hello" class="hero-hello" aria-hidden="true">Hey, esmu...</p>
       <h1 class="hero-name">Eleonora<br>Taube</h1>
       <p class="hero-tagline">There is beauty in simplicity</p>
       <ul class="hero-roles">
-        <li>PR speciāliste</li>
-        <li>Grafiskā dizainere</li>
-        <li>Sociālo mediju speciāliste</li>
+        <li data-i18n="role.pr">PR speciāliste</li>
+        <li data-i18n="role.design">Grafiskā dizainere</li>
+        <li data-i18n="role.social">Sociālo mediju speciāliste</li>
       </ul>
     </div>
-    <a class="hero-down" href="#par-mani" aria-label="Ritini uz leju"><span class="scroll-mouse" aria-hidden="true"><span class="scroll-dot"></span></span></a>
+    <a class="hero-down" href="#par-mani" aria-label="Ritini uz leju" data-i18n-aria="aria.down"><span class="scroll-mouse" aria-hidden="true"><span class="scroll-dot"></span></span></a>
   </section>
 
   <section id="par-mani" class="about wrap">
     <div class="about-text">
-      <h2 class="display">Par mani</h2>
-      <p class="about-lead">Esmu Eleonora - komunikācijas un dizaina speciāliste ar interesi par to, kā ideju pārvērst vizuālā stāstā.</p>
+      <h2 data-i18n="about.title" class="display">Par mani</h2>
+      <p data-i18n="about.lead" class="about-lead">Esmu Eleonora - komunikācijas un dizaina speciāliste ar interesi par to, kā ideju pārvērst vizuālā stāstā.</p>
       <div class="about-body">
-        <p>Man patīk radīt risinājumus, kuros satiekas estētika, jēga un funkcionalitāte. Mani interesē vizuālā identitāte, digitālā komunikācija un sociālo tīklu saturs, īpašu uzmanību pievēršot tam, kā vizuālais vēstījums spēj uzrunāt, radīt emocijas un palikt atmiņā.</p>
-        <p>Labs dizains nav tikai vizuāli pievilcīgs - tas ir pārdomāts, saprotams un ar savu stāstu. Tieši šajā līdzsvarā starp radošumu un stratēģiju es rodu vislielāko iedvesmu.</p>
+        <p data-i18n="about.p1">Man patīk radīt risinājumus, kuros satiekas estētika, jēga un funkcionalitāte. Mani interesē vizuālā identitāte, digitālā komunikācija un sociālo tīklu saturs, īpašu uzmanību pievēršot tam, kā vizuālais vēstījums spēj uzrunāt, radīt emocijas un palikt atmiņā.</p>
+        <p data-i18n="about.p2">Labs dizains nav tikai vizuāli pievilcīgs - tas ir pārdomāts, saprotams un ar savu stāstu. Tieši šajā līdzsvarā starp radošumu un stratēģiju es rodu vislielāko iedvesmu.</p>
       </div>
     </div>
     <figure class="about-photo">
-      <img src="assets/images/par-mani-portrait.jpg" alt="Portrets sarkanā studijas fonā, melnā kleitā" />
+      <img data-i18n-alt="alt.par-mani-portrait" src="assets/images/par-mani-portrait.jpg" alt="Portrets sarkanā studijas fonā, melnā kleitā" />
       <figcaption class="note-hand">
         <svg class="note-arrow" viewBox="0 0 120 70" aria-hidden="true"><path d="M4 60 C 30 62, 70 50, 104 14" /><path d="M86 12 L 106 12 L 102 32" /></svg>
-        <span>tā esmu es</span>
+        <span data-i18n="about.note">tā esmu es</span>
       </figcaption>
     </figure>
   </section>
 
   <section class="skills">
     <div class="wrap">
-      <h2 class="display display--small">Prasmes</h2>
+      <h2 data-i18n="skills.title" class="display display--small">Prasmes</h2>
       <dl class="skill-rows">
         <div class="skill-row">
-          <dt>Komunikācija &amp; digitālā vide</dt>
+          <dt data-i18n="skills.comm.title">Komunikācija &amp; digitālā vide</dt>
           <dd><ul>
-            <li>Zīmola komunikācija</li>
-            <li>Komunikācijas plānu izstrāde</li>
-            <li>Sociālo mediju stratēģija</li>
-            <li>Sociālo tīklu pārvaldīšana</li>
-            <li>Satura veidošana &amp; copywriting</li>
-            <li>Preses relīzes</li>
-            <li>Mājaslapas administrēšana</li>
-            <li>Prezentēšana &amp; publiskā uzstāšanās</li>
-            <li>MI rīku integrēšana darba procesos</li>
+            <li data-i18n="skills.comm.1">Zīmola komunikācija</li>
+            <li data-i18n="skills.comm.2">Komunikācijas plānu izstrāde</li>
+            <li data-i18n="skills.comm.3">Sociālo mediju stratēģija</li>
+            <li data-i18n="skills.comm.4">Sociālo tīklu pārvaldīšana</li>
+            <li data-i18n="skills.comm.5">Satura veidošana &amp; copywriting</li>
+            <li data-i18n="skills.comm.6">Preses relīzes</li>
+            <li data-i18n="skills.comm.7">Mājaslapas administrēšana</li>
+            <li data-i18n="skills.comm.8">Prezentēšana &amp; publiskā uzstāšanās</li>
+            <li data-i18n="skills.comm.9">MI rīku integrēšana darba procesos</li>
           </ul></dd>
         </div>
         <div class="skill-row">
-          <dt>Dizains</dt>
+          <dt data-i18n="skills.design.title">Dizains</dt>
           <dd><ul>
-            <li>Vizuālā identitāte</li>
-            <li>Infografikas</li>
-            <li>Digitālā tēla veidošana</li>
-            <li>UI/UX dizains</li>
-            <li>Prototipēšana</li>
-            <li>Fotografēšana &amp; foto apstrāde</li>
-            <li>Video montāža</li>
+            <li data-i18n="skills.design.1">Vizuālā identitāte</li>
+            <li data-i18n="skills.design.2">Infografikas</li>
+            <li data-i18n="skills.design.3">Digitālā tēla veidošana</li>
+            <li data-i18n="skills.design.4">UI/UX dizains</li>
+            <li data-i18n="skills.design.5">Prototipēšana</li>
+            <li data-i18n="skills.design.6">Fotografēšana &amp; foto apstrāde</li>
+            <li data-i18n="skills.design.7">Video montāža</li>
           </ul></dd>
         </div>
         <div class="skill-row">
-          <dt>Darbs ar cilvēkiem</dt>
+          <dt data-i18n="skills.people.title">Darbs ar cilvēkiem</dt>
           <dd><ul>
-            <li>Projektu koordinēšana</li>
-            <li>Sadarbība ar klientiem</li>
-            <li>Pasākumu organizēšana</li>
-            <li>Pacientu un klientu koordinēšana</li>
+            <li data-i18n="skills.people.1">Projektu koordinēšana</li>
+            <li data-i18n="skills.people.2">Sadarbība ar klientiem</li>
+            <li data-i18n="skills.people.3">Pasākumu organizēšana</li>
+            <li data-i18n="skills.people.4">Pacientu un klientu koordinēšana</li>
           </ul></dd>
         </div>
         <div class="skill-row">
-          <dt>Rīki</dt>
+          <dt data-i18n="skills.tools.title">Rīki</dt>
           <dd><ul>
             <li>Figma</li>
             <li>Adobe XD</li>
@@ -109,12 +115,12 @@
             <li>Adobe Lightroom</li>
             <li>Adobe Premiere Pro</li>
             <li>CapCut</li>
-            <li>Satura pārvaldības sistēmas (WordPress, Mozello, TVP)</li>
+            <li data-i18n="skills.tools.8">Satura pārvaldības sistēmas (WordPress, Mozello, TVP)</li>
             <li>Meta Business Suite</li>
             <li>Notion</li>
             <li>Google Workspace</li>
             <li>MS Office</li>
-            <li>Claude &amp; MCP integrācijas</li>
+            <li data-i18n="skills.tools.13">Claude &amp; MCP integrācijas</li>
             <li>Visual Studio Code</li>
             <li>GitHub</li>
           </ul></dd>
@@ -124,27 +130,27 @@
   </section>
 
   <section id="pieredze" class="experience wrap">
-    <h2 class="display">Pieredze</h2>
+    <h2 data-i18n="exp.title" class="display">Pieredze</h2>
     <ol class="jobs">
       <li class="job">
-        <h3>PR speciāliste</h3>
-        <p>Mājaslapas administrēšana un pārvaldīšana, sociālo tīklu pārvaldīšana un komunikācijas plānu izstrāde, vizuālo materiālu un infografiku veidošana, preses relīzes, pasākumu organizēšana.</p>
+        <h3 data-i18n="job1.title">PR speciāliste</h3>
+        <p data-i18n="job1.text">Mājaslapas administrēšana un pārvaldīšana, sociālo tīklu pārvaldīšana un komunikācijas plānu izstrāde, vizuālo materiālu un infografiku veidošana, preses relīzes, pasākumu organizēšana.</p>
       </li>
       <li class="job">
-        <h3>Ārštata grafiskā dizainere</h3>
-        <p>Vizuālās identitātes un grafiskā dizaina risinājumi zīmoliem un uzņēmumiem: pārdomāti, estētiski un mērķauditorijai atbilstoši. Individuāla pieeja katram projektam un cieša sadarbība ar klientiem - no idejas līdz gala rezultātam.</p>
+        <h3 data-i18n="job2.title">Ārštata grafiskā dizainere</h3>
+        <p data-i18n="job2.text">Vizuālās identitātes un grafiskā dizaina risinājumi zīmoliem un uzņēmumiem: pārdomāti, estētiski un mērķauditorijai atbilstoši. Individuāla pieeja katram projektam un cieša sadarbība ar klientiem - no idejas līdz gala rezultātam.</p>
       </li>
       <li class="job">
-        <h3>Pacientu koordinatore</h3>
-        <p>Onkoloģisko pacientu koordinēšana ambulatorajā ķirurģijā - efektīva ārstniecības procesa un informācijas aprite starp pacientiem, ārstiem un slimnīcas struktūrvienībām.</p>
+        <h3 data-i18n="job3.title">Pacientu koordinatore</h3>
+        <p data-i18n="job3.text">Onkoloģisko pacientu koordinēšana ambulatorajā ķirurģijā - efektīva ārstniecības procesa un informācijas aprite starp pacientiem, ārstiem un slimnīcas struktūrvienībām.</p>
       </li>
     </ol>
     <div class="also">
-      <h3 class="also-title">Vēl</h3>
+      <h3 data-i18n="exp.also" class="also-title">Vēl</h3>
       <ul class="also-list">
-        <li><strong>Digitālā satura izveide</strong> SMU "Trīsreizējs" · ASV uzņēmums "Lift" · SIA "Milzu!" · Fizisko aktivitāšu klīnika "4x4"</li>
-        <li><strong>Deju skolotāja</strong> Profesionālās ievirzes deju skola "Benefice"</li>
-        <li><strong>Vadītāja asistente</strong> Fizisko aktivitāšu klīnika "4x4"</li>
+        <li data-i18n="also.1"><strong>Digitālā satura izveide</strong> SMU "Trīsreizējs" · ASV uzņēmums "Lift" · SIA "Milzu!" · Fizisko aktivitāšu klīnika "4x4"</li>
+        <li data-i18n="also.2"><strong>Deju skolotāja</strong> Profesionālās ievirzes deju skola "Benefice"</li>
+        <li data-i18n="also.3"><strong>Vadītāja asistente</strong> Fizisko aktivitāšu klīnika "4x4"</li>
       </ul>
     </div>
   </section>
@@ -160,49 +166,49 @@
 
   <section id="darbi" class="projects">
     <div class="wrap">
-      <h2 class="display">Projekti</h2>
+      <h2 data-i18n="proj.title" class="display">Projekti</h2>
     </div>
 
     <article class="case-block">
       <div class="case-text">
-        <h3>Infografikas</h3>
-        <p>Informatīvi vizuāļi, kas sarežģītu informāciju padara skaidru un viegli uztveramu.</p>
+        <h3 data-i18n="case1.title">Infografikas</h3>
+        <p data-i18n="case1.text">Informatīvi vizuāļi, kas sarežģītu informāciju padara skaidru un viegli uztveramu.</p>
       </div>
       <div class="strip">
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/infografika-2.png"><img src="assets/images/infografika-2.png" alt="Infografika 'Limfostāze ir hronisks stāvoklis': stadijas, faktori un mazināšanas stratēģija" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/infografika-bereal.jpg"><img src="assets/images/infografika-bereal.jpg" alt="Infografika par lietotni BeReal: lietojamība, iesaiste un nozīme" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/infografika-2.png"><img data-i18n-alt="alt.infografika-2" src="assets/images/infografika-2.png" alt="Infografika 'Limfostāze ir hronisks stāvoklis': stadijas, faktori un mazināšanas stratēģija" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/infografika-bereal.jpg"><img data-i18n-alt="alt.infografika-bereal" src="assets/images/infografika-bereal.jpg" alt="Infografika par lietotni BeReal: lietojamība, iesaiste un nozīme" loading="lazy" /></div>
       </div>
     </article>
 
     <article class="case-block">
       <div class="case-text">
-        <h3>Sociālo tīklu vizuāļi</h3>
-        <p>Vizuāļi un veidnes sociālajiem tīkliem, kas strādā gan zīmolam, gan auditorijai.</p>
+        <h3 data-i18n="case2.title">Sociālo tīklu vizuāļi</h3>
+        <p data-i18n="case2.text">Vizuāļi un veidnes sociālajiem tīkliem, kas strādā gan zīmolam, gan auditorijai.</p>
       </div>
       <div class="strip">
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/linkedin-content-fire.png"><img src="assets/images/linkedin-content-fire.png" alt="LinkedIn vizuālis: Content is fire, social media is gasoline" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/linkedin-roles.png"><img src="assets/images/linkedin-roles.png" alt="LinkedIn vizuālis: Some roles don't just teach you skills. They shape how you see people." loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/soc-fb.png"><img src="assets/images/soc-fb.png" alt="Sociālo tīklu vizuālis: konsultācijas pie speciālistiem un zobu veselība skaitļos" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/soc-vecmates-vizites.jpg"><img src="assets/images/soc-vecmates-vizites.jpg" alt="Sociālo tīklu vizuālis par pilotprojektu 'Vecmātes mājas vizīte'" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/soc-web-mockups.jpg"><img src="assets/images/soc-web-mockups.jpg" alt="Sociālo tīklu vizuālis 'Ieskaties!' ar mājaslapas maketu telefonā" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/coming-soon.png"><img src="assets/images/coming-soon.png" alt="Pasākuma lektoru prezentācija: Elizabete Tauriņa un Egija Troščenko" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/atplauksti-atsauksmes.png"><img src="assets/images/atplauksti-atsauksmes.png" alt="Atsauksmes par pasākumu 'Atplauksti sievišķībā'" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/atplauksti-jolanta.jpg"><img src="assets/images/atplauksti-jolanta.jpg" alt="Pasākuma 'Atplauksti sievišķībā' lektores prezentācija: Jolanta" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/linkedin-content-fire.png"><img data-i18n-alt="alt.linkedin-content-fire" src="assets/images/linkedin-content-fire.png" alt="LinkedIn vizuālis: Content is fire, social media is gasoline" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/linkedin-roles.png"><img data-i18n-alt="alt.linkedin-roles" src="assets/images/linkedin-roles.png" alt="LinkedIn vizuālis: Some roles don't just teach you skills. They shape how you see people." loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/soc-fb.png"><img data-i18n-alt="alt.soc-fb" src="assets/images/soc-fb.png" alt="Sociālo tīklu vizuālis: konsultācijas pie speciālistiem un zobu veselība skaitļos" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/soc-vecmates-vizites.jpg"><img data-i18n-alt="alt.soc-vecmates-vizites" src="assets/images/soc-vecmates-vizites.jpg" alt="Sociālo tīklu vizuālis par pilotprojektu 'Vecmātes mājas vizīte'" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/soc-web-mockups.jpg"><img data-i18n-alt="alt.soc-web-mockups" src="assets/images/soc-web-mockups.jpg" alt="Sociālo tīklu vizuālis 'Ieskaties!' ar mājaslapas maketu telefonā" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/coming-soon.png"><img data-i18n-alt="alt.coming-soon" src="assets/images/coming-soon.png" alt="Pasākuma lektoru prezentācija: Elizabete Tauriņa un Egija Troščenko" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/atplauksti-atsauksmes.png"><img data-i18n-alt="alt.atplauksti-atsauksmes" src="assets/images/atplauksti-atsauksmes.png" alt="Atsauksmes par pasākumu 'Atplauksti sievišķībā'" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/atplauksti-jolanta.jpg"><img data-i18n-alt="alt.atplauksti-jolanta" src="assets/images/atplauksti-jolanta.jpg" alt="Pasākuma 'Atplauksti sievišķībā' lektores prezentācija: Jolanta" loading="lazy" /></div>
       </div>
     </article>
 
     <article class="case-block">
       <div class="case-text">
-        <h3>Fotogrāfija</h3>
-        <p>Mirkļi, detaļas un perspektīvas, kas piesaista uzmanību.</p>
+        <h3 data-i18n="case3.title">Fotogrāfija</h3>
+        <p data-i18n="case3.text">Mirkļi, detaļas un perspektīvas, kas piesaista uzmanību.</p>
       </div>
       <div class="strip">
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-4.jpg"><img src="assets/images/fotografija-4.jpg" alt="Dejotāji pie stieņa ar paceltām rokām" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-2.jpg"><img src="assets/images/fotografija-2.jpg" alt="Kāju līnijas tuvplāns studijā" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-3.jpg"><img src="assets/images/fotografija-3.jpg" alt="Kakla un pleca līnija, tuvplāns" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-6.jpg"><img src="assets/images/fotografija-6.jpg" alt="Dejotāji kustībā deju zālē" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-5.jpg"><img src="assets/images/fotografija-5.jpg" alt="Izplūdušas kājas deju zālē" loading="lazy" /></div>
-        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-1.jpg"><img src="assets/images/fotografija-1.jpg" alt="Amsterdamas iela ar garāmbraucošām mašīnām, melnbalts kadrs" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-4.jpg"><img data-i18n-alt="alt.fotografija-4" src="assets/images/fotografija-4.jpg" alt="Dejotāji pie stieņa ar paceltām rokām" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-2.jpg"><img data-i18n-alt="alt.fotografija-2" src="assets/images/fotografija-2.jpg" alt="Kāju līnijas tuvplāns studijā" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-3.jpg"><img data-i18n-alt="alt.fotografija-3" src="assets/images/fotografija-3.jpg" alt="Kakla un pleca līnija, tuvplāns" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-6.jpg"><img data-i18n-alt="alt.fotografija-6" src="assets/images/fotografija-6.jpg" alt="Dejotāji kustībā deju zālē" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-5.jpg"><img data-i18n-alt="alt.fotografija-5" src="assets/images/fotografija-5.jpg" alt="Izplūdušas kājas deju zālē" loading="lazy" /></div>
+        <div class="frame" role="button" tabindex="0" data-full="assets/images/fotografija-1.jpg"><img data-i18n-alt="alt.fotografija-1" src="assets/images/fotografija-1.jpg" alt="Amsterdamas iela ar garāmbraucošām mašīnām, melnbalts kadrs" loading="lazy" /></div>
       </div>
     </article>
   </section>
@@ -217,7 +223,7 @@
       <p class="signature" aria-hidden="true">Eleonora</p>
       <div class="contact-bottom">
         <span>Eleonora Taube</span>
-        <span>Rīga, Latvija</span>
+        <span data-i18n="contact.city">Rīga, Latvija</span>
       </div>
     </div>
   </footer>
@@ -227,9 +233,9 @@
 <div class="cursor" aria-hidden="true"></div>
 
 <div class="lightbox" id="lightbox" aria-hidden="true">
-  <button class="lb-close" type="button" aria-label="Aizvērt">&times;</button>
-  <button class="lb-nav lb-prev" type="button" aria-label="Iepriekšējais attēls">&#8249;</button>
-  <button class="lb-nav lb-next" type="button" aria-label="Nākamais attēls">&#8250;</button>
+  <button class="lb-close" type="button" aria-label="Aizvērt" data-i18n-aria="aria.close">&times;</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Iepriekšējais attēls" data-i18n-aria="aria.prev">&#8249;</button>
+  <button class="lb-nav lb-next" type="button" aria-label="Nākamais attēls" data-i18n-aria="aria.next">&#8250;</button>
   <figure class="lb-figure">
     <img class="lb-img" id="lightboxImg" src="" alt="" />
     <figcaption class="lb-cap">
@@ -239,6 +245,7 @@
   </figure>
 </div>
 
-<script src="script.js?v=6"></script>
+<script src="i18n.js?v=1"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>

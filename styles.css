@@ -90,6 +90,16 @@ p{ margin:0; }
 .links a{ text-decoration:none; color:var(--paper); background:linear-gradient(#e7a3ab,#e7a3ab) 0 100% / 0 1px no-repeat; transition:background-size .3s ease; }
 .links a:hover, .links a:focus-visible{ background-size:100% 1px; }
 @media (max-width:640px){ .links{ display:none; } }
+.nav-right{ display:flex; align-items:center; gap:clamp(20px,3vw,44px); }
+.lang-switch{ display:flex; gap:2px; font-size:0.78rem; font-weight:500; letter-spacing:0.06em; }
+.lang-switch button{
+  font:inherit; letter-spacing:inherit; color:rgba(var(--paper-rgb),0.55);
+  background:none; border:1px solid transparent; border-radius:999px;
+  padding:5px 10px; cursor:pointer; transition:color .2s ease, border-color .2s ease;
+}
+.lang-switch button:hover{ color:var(--paper); }
+.lang-switch button[aria-pressed="true"]{ color:var(--paper); border-color:rgba(var(--paper-rgb),0.45); }
+.lang-switch button:focus-visible{ outline:1px solid #e7a3ab; outline-offset:2px; }
 
 .hero-photo{
   position:absolute; top:0; right:0; bottom:0;
@@ -418,6 +428,7 @@ p{ margin:0; }
   }
   .cursor.on{ transition:none; }
   .cursor::after{ content:"Skatīt"; }
+  html[lang="en"] .cursor::after{ content:"View"; }
   .is-dragging .cursor::after{ content:"\2190  \2192"; letter-spacing:0.1em; }
   .strip .frame{ cursor:none; }
 }

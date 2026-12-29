@@ -21,6 +21,7 @@ npx serve .
 
 ```
 index.html          all page markup and copy (Latvian)
+i18n.js             English translations + the LV / EN switch
 styles.css           full design system + layout
 script.js             project lightbox, "Skatīt" cursor, image-row arrows + progress line
 assets/
@@ -64,7 +65,11 @@ images (mouse only; touch and keyboard keep the defaults). No scroll reveals.
 
 ## Content notes
 
-- All copy is in Latvian, written in first person.
+- All copy is in Latvian, written in first person. The LV / EN switch in the
+  top nav swaps in the English text from `i18n.js`, matched by each element's
+  `data-i18n` key (`data-i18n-alt` for image alt text, `data-i18n-aria` for
+  aria-labels). When you change Latvian text, update the English line too.
+  The choice is remembered; `?lang=en` in the URL opens the English version.
 - Experience, education, languages and skills are pulled from her CV
   (`Eleonora_Taube_CV_2026.pdf`, not included in this repo).
 - Project images live in `assets/images/`: Infografikas (`infografika-2`, `infografika-bereal`), Sociālo tīklu vizuāļi (`linkedin-content-fire`,
