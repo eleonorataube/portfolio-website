@@ -69,7 +69,9 @@ images (mouse only; touch and keyboard keep the defaults). No scroll reveals.
   top nav swaps in the English text from `i18n.js`, matched by each element's
   `data-i18n` key (`data-i18n-alt` for image alt text, `data-i18n-aria` for
   aria-labels). When you change Latvian text, update the English line too.
-  The choice is remembered; `?lang=en` in the URL opens the English version.
+  First-time visitors get Latvian if their browser lists Latvian, otherwise
+  English; after that their choice is remembered. `?lang=en` / `?lang=lv` in
+  the URL overrides both.
 - Experience, education, languages and skills are pulled from her CV
   (`Eleonora_Taube_CV_2026.pdf`, not included in this repo).
 - Project images live in `assets/images/`: Infografikas (`infografika-2`, `infografika-bereal`), Sociālo tīklu vizuāļi (`linkedin-content-fire`,

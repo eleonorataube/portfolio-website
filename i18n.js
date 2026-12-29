@@ -1,7 +1,8 @@
 // LV / EN language switch. The Latvian text is what's written in index.html;
 // the English versions live here, matched by the element's data-i18n key
 // (text), data-i18n-alt (image alt text) or data-i18n-aria (aria-label).
-// The choice is remembered, and ?lang=en / ?lang=lv in the URL picks one.
+// On a first visit the language follows the browser's settings; after that
+// the visitor's choice is remembered. ?lang=en / ?lang=lv in the URL wins.
 var I18N_EN = {
   'meta.title': 'Eleonora Taube - Portfolio',
   'meta.description': 'Eleonora Taube - PR specialist, graphic designer and social media specialist. There is beauty in simplicity.',
@@ -147,7 +148,13 @@ var I18N_EN = {
   var param = new URLSearchParams(location.search).get('lang');
   var saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
-  var start = param === 'en' || param === 'lv' ? param : saved === 'en' ? 'en' : 'lv';
+  // First visit: Latvian if the browser lists Latvian among its languages,
+  // English for everyone else
+  var browser = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''])
+    .some(function (l) { return /^lv\b/i.test(l); }) ? 'lv' : 'en';
+  var start = param === 'en' || param === 'lv' ? param
+    : saved === 'en' || saved === 'lv' ? saved
+    : browser;
   if (start === 'en') apply('en');
 
   document.querySelectorAll('.lang-switch [data-lang]').forEach(function (b) {
